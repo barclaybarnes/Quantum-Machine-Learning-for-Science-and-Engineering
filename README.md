@@ -56,6 +56,7 @@ All notebooks run in **Google Colab**, so you only need a web browser. There's n
 | M5 | QML in Quality Prediction and Inspection | [`M5_QualityPrediction/`](M5_QualityPrediction/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ORG/REPO/blob/main/M5_QualityPrediction/NOTEBOOK.ipynb) |
 | M6 | QML in Patient Flow Analysis | [`M6_PatientFlow/`](M6_PatientFlow/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ORG/REPO/blob/main/M6_PatientFlow/NOTEBOOK.ipynb) |
 | M7 | QML in Energy Consumption Estimation | [`M7_EnergyConsumption/`](M7_EnergyConsumption/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ORG/REPO/blob/main/M7_EnergyConsumption/NOTEBOOK.ipynb) |
+| M8 | QML in Maintenance Recommendation | [`M8_HardwareMaintenance/`](M8_HardwareMaintenance/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ORG/REPO/blob/main/M8_HardwareMaintenance/M8_HardwareMaintenance.ipynb) |
 | M9 | Road Maintenance Prediction (runs on real IBM quantum hardware) | [`M9_RoadMaintenance/`](M9_RoadMaintenance/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ORG/REPO/blob/main/M9_RoadMaintenance/M9_RoadMaintenance.ipynb) |
 
 > Module content and numbering are subject to change. The [website](https://SITE-LINK-PLACEHOLDER) always has the current list.
@@ -103,7 +104,8 @@ This repository is part of the QML4S&E community effort to promote long-term QML
 
 ## Acknowledgments
 
-<!-- TODO: funding acknowledgment (e.g., grant number), PIs, and contributors -->
+The work is partially supported by the U.S. National Science Foundation under award \#2413540. Any opinions, findings, and conclusions or recommendations expressed in this material are those of the authors and do not necessarily reflect the views of the National Science Foundation.
+
 Developed at Kennesaw State University, College of Computing and Software Engineering.
 
 ## License
