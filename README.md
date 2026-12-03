@@ -48,7 +48,7 @@ All notebooks run in **Google Colab**, so you only need a web browser. There's n
 
 | # | Module | Folder | Open in Colab |
 |---|---|---|---|
-| M0 | Overview and Hello World Example | [`M0_HelloWorld/`](M0_HelloWorld/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ORG/REPO/blob/main/M0_HelloWorld/NOTEBOOK.ipynb) |
+| M0 | Overview, Hello World Example, and IBM Quantum Account Setup | [`M0_HelloWorld/`](M0_HelloWorld/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ORG/REPO/blob/main/M0_HelloWorld/NOTEBOOK.ipynb) |
 | M1 | Quantum Support Vector Machine | [`M1_QSVM/`](M1_QSVM/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ORG/REPO/blob/main/M1_QSVM/NOTEBOOK.ipynb) |
 | M2 | Quantum Neural Networks | [`M2_QNN/`](M2_QNN/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ORG/REPO/blob/main/M2_QNN/NOTEBOOK.ipynb) |
 | M3 | Quantum vs. Classical Machine Learning | [`M3_QML_vs_ML/`](M3_QML_vs_ML/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ORG/REPO/blob/main/M3_QML_vs_ML/NOTEBOOK.ipynb) |
