@@ -15,4 +15,4 @@
 - *Change the number of quantum training samples (`N_QUANTUM` = 200, 400, 800, 1200) and plot accuracy against training time.*
 - *Swap the ansatz for a different PennyLane template (for example `BasicEntanglerLayers` or `SimplifiedTwoDesign`), or try a different optimizer (`AdamOptimizer`, `GradientDescentOptimizer`).*
 - *Rerun the hardware job with `resilience_level=1` (readout error mitigation) and compare accuracy and QPU time against the raw run.*
-- *Try a different tabular dataset (change `CSV_PATH`, `TARGET`, and `CANDIDATE_FEATURES`) and compare the performance of the traditional Naive Bayes, Hybrid Quantum Kernel SVM, and VQC models.*
+- *Try a different dataset (change `CSV_PATH`, `TARGET`, and `CANDIDATE_FEATURES`) and compare the performance of the traditional Naive Bayes, Hybrid Quantum Kernel SVM, and VQC models.*
