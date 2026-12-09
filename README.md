@@ -36,9 +36,9 @@ Every module follows a three-stage hands-on learning cycle:
 
 | Stage | Purpose | File |
 |---|---|---|
-| **Pre-Lab** | Conceptualization: background concepts and lab overview | `PreLab.md` |
+| **Pre-Lab** | Conceptualization: background concepts and lab overview | `Pre-Lab.md` |
 | **Lab** | Hands-on practice in Google Colab | `*.ipynb` |
-| **Post-Lab** | Creative enhancement: extension questions and analysis | `PostLab.md` |
+| **Post-Lab** | Creative enhancement: extension questions and analysis | `Post-Lab.md` |
 
 All notebooks run in **Google Colab**, so you only need a web browser. There's nothing to install locally. Modules are open-source, self-contained, and designed to be adapted for your own courses.
 
@@ -48,16 +48,16 @@ All notebooks run in **Google Colab**, so you only need a web browser. There's n
 
 | # | Module | Folder | Open in Colab |
 |---|---|---|---|
-| M0 | Overview, Hello World Example, and IBM Quantum Account Setup | [`M0_HelloWorld/`](M0_HelloWorld/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ORG/REPO/blob/main/M0_HelloWorld/NOTEBOOK.ipynb) |
-| M1 | Quantum Support Vector Machine | [`M1_QSVM/`](M1_QSVM/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ORG/REPO/blob/main/M1_QSVM/NOTEBOOK.ipynb) |
-| M2 | Quantum Neural Networks | [`M2_QNN/`](M2_QNN/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ORG/REPO/blob/main/M2_QNN/NOTEBOOK.ipynb) |
-| M3 | Quantum vs. Classical Machine Learning | [`M3_QML_vs_ML/`](M3_QML_vs_ML/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ORG/REPO/blob/main/M3_QML_vs_ML/NOTEBOOK.ipynb) |
-| M4 | QML in Predicting Product Backorder | [`M4_Backorder/`](M4_Backorder/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ORG/REPO/blob/main/M4_Backorder/NOTEBOOK.ipynb) |
-| M5 | QML in Quality Prediction and Inspection | [`M5_QualityPrediction/`](M5_QualityPrediction/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ORG/REPO/blob/main/M5_QualityPrediction/NOTEBOOK.ipynb) |
-| M6 | QML in Patient Flow Analysis | [`M6_PatientFlow/`](M6_PatientFlow/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ORG/REPO/blob/main/M6_PatientFlow/NOTEBOOK.ipynb) |
-| M7 | QML in Energy Consumption Estimation | [`M7_EnergyConsumption/`](M7_EnergyConsumption/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ORG/REPO/blob/main/M7_EnergyConsumption/NOTEBOOK.ipynb) |
-| M8 | QML in Maintenance Recommendation | [`M8_HardwareMaintenance/`](M8_HardwareMaintenance/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ORG/REPO/blob/main/M8_HardwareMaintenance/M8_HardwareMaintenance.ipynb) |
-| M9 | Road Maintenance Prediction (runs on real IBM quantum hardware) | [`M9_RoadMaintenance/`](M9_RoadMaintenance/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ORG/REPO/blob/main/M9_RoadMaintenance/M9_RoadMaintenance.ipynb) |
+| M0 | Overview, Hello World Example, and IBM Quantum Account Setup | [`M0-Getting-Started-Overview-and-Hello-World-Example/`](M0-Getting-Started-Overview-and-Hello-World-Example/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1GyTlLHFJUMAdk7EbB73PjsVf5OD9HMg9?usp=sharing) |
+| M1 | Quantum Support Vector Machine | [`M1-Quantum-Support-Vector-Machine/`](M1-Quantum-Support-Vector-Machine/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1hqQOa3hHhzB9S2HjceaJStvQqWWv_sxY?usp=sharing) |
+| M2 | Quantum Neural Networks | [`M2-Quantum-Neural-Networks/`](M2-Quantum-Neural-Networks/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1TjqNgD7Pe4w_yBMNoP-hyaCG8kaJL2dy?usp=sharing) |
+| M3 | Quantum vs. Classical Machine Learning | [`M3-QML-vs-CML/`](M3-QML-vs-CML/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1uchnPpV-2pKPSx2_VEq5Tp8NmhM4qmLl?usp=sharing) |
+| M4 | QML in Predicting Product Backorder | [`M4-Predicting-Product-Back-order/`](M4-Predicting-Product-Back-order/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1KeSAomK1jjZVjHZtEQUepk5vT0P6YXNZ?usp=sharing) |
+| M5 | QML in Quality Prediction and Inspection | [`M5-Quality-Prediction-and-Inspection/`](M5-Quality-Prediction-and-Inspection/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1hhoZJOGTVJ01mNwKP3lnFKRLv88Dai5M?usp=sharing) |
+| M6 | QML in Patient Flow Analysis | [`M6-Patient-Flow-Analysis-and-Optimization/`](M6-Patient-Flow-Analysis-and-Optimization/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1tzq2uUSsHXpcHX_rmOxLsMZjgcT0jTPK?usp=sharing) |
+| M7 | QML in Energy Consumption Estimation | [`M7-Energy-Consumption-Estimation/`](M7-Energy-Consumption-Estimation/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1EpDehPLtW3mtWB6_pLo-3wZ_kLAu6zF_?usp=sharing) |
+| M8 | QML in Maintenance Recommendation | [`M8-Maintenance-Action-Recommendation/`](M8-Maintenance-Action-Recommendation/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1uTHp9blNBqldvZNXcff2q1rti8m4OJkn?usp=sharing) |
+| M9 | Road Maintenance Prediction (runs on real IBM quantum hardware) | [`M9-Road-Maintenance-Action-Recommendation/`](M9-Road-Maintenance-Action-Recommendation/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1NWJpxYsbKGfar8REnlxzPclIKkiwQbmY?usp=sharing) |
 
 > Module content and numbering are subject to change. The [website](https://SITE-LINK-PLACEHOLDER) always has the current list.
 
@@ -68,19 +68,35 @@ All notebooks run in **Google Colab**, so you only need a web browser. There's n
 ```
 .
 ├── README.md
-├── M0_HelloWorld/
-│   ├── PreLab.md
-│   ├── <notebook>.ipynb
-│   └── PostLab.md
-├── M1_QSVM/
-│   ├── PreLab.md
-│   ├── <notebook>.ipynb
-│   └── PostLab.md
-├── ...
-└── M9_RoadMaintenance/
-    ├── PreLab.md
-    ├── M9_RoadMaintenance.ipynb
-    └── PostLab.md
+├── images/                      # Figures used by the module pages
+├── M0-Getting-Started-Overview-and-Hello-World-Example/
+│   ├── M0-Getting-Started-Overview-and-Hello-World-Example.md
+│   ├── Overview/
+│   │   ├── Overview.md
+│   │   ├── Python-Basics.md
+│   │   ├── Qiskit-VS-Pennylane.md
+│   │   └── Machine-Learning.md
+│   ├── Helloworld-example/
+│   │   ├── Helloworld-example.md
+│   │   └── Outputs.md
+│   ├── IBM-Quantum-Setup.md
+│   └── Post-Lab.md
+├── M1-Quantum-Support-Vector-Machine/
+│   ├── M1-Quantum-Support-Vector-Machine.md
+│   ├── Pre-Lab.md
+│   ├── Lab.md
+│   └── Post-Lab.md
+├── M2-Quantum-Neural-Networks/
+│   ├── M2-Quantum-Neural-Networks.md
+│   ├── Pre-Lab.md
+│   ├── Lab/
+│   │   ├── Lab.md
+│   │   └── Graphs.md
+│   └── Post-Lab.md
+├── ...                          # M3–M8 follow the same pattern
+└── M9-Road-Maintenance-Action-Recommendation/
+    ├── M9-Road-Maintenance-Action-Recommendation.md
+    └── Pre-Lab.md
 ```
 
 ---
@@ -88,11 +104,11 @@ All notebooks run in **Google Colab**, so you only need a web browser. There's n
 ## Getting Started
 
 1. Pick a module from the table above (new to QML? start with **M0**).
-2. Read the module's `PreLab.md`.
+2. Read the module's `Pre-Lab.md`.
 3. Click **Open in Colab** to launch the notebook in your browser, then run the cells top to bottom.
    - Some notebooks load datasets from Google Drive. Update the file path in the notebook if prompted.
    - Modules that run on real quantum hardware need a free [IBM Quantum](https://quantum.cloud.ibm.com/) account. Store your API key and instance CRN in Colab Secrets (key icon in the left sidebar), not in the notebook itself.
-4. Finish with the module's `PostLab.md`.
+4. Finish with the module's `Post-Lab.md`.
 
 ---
 
