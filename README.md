@@ -1,12 +1,12 @@
 # QML4S&E: Quantum Machine Learning Cybertraining for Science and Engineering
 
 <p align="center">
-  <a href="https://SITE-LINK-PLACEHOLDER">
+  <a href="https://sites.google.com/view/qml4se">
     <img src="https://img.shields.io/badge/%F0%9F%8C%90%20Visit%20the%20QML4S%26E%20Website-Start%20Here-1f6feb?style=for-the-badge" alt="Visit the QML4S&E Website">
   </a>
 </p>
 
-> **📍 Start here: [QML4S&E Website](https://SITE-LINK-PLACEHOLDER)**
+> **📍 Start here: [QML4S&E Website](https://sites.google.com/view/qml4se)**
 > The website is the main home of the learning modules. This repository mirrors the module materials (pre-lab, notebook, post-lab) for version control and open-source access.
 
 ---
@@ -37,7 +37,7 @@ Every module follows a three-stage hands-on learning cycle:
 | Stage | Purpose | File |
 |---|---|---|
 | **Pre-Lab** | Conceptualization: background concepts and lab overview | `Pre-Lab.md` |
-| **Lab** | Hands-on practice in Google Colab | `*.ipynb` |
+| **Lab** | Hands-on practice in Google Colab | `Lab.md` (with an Open in Colab link) and `Code/*.ipynb` |
 | **Post-Lab** | Creative enhancement: extension questions and analysis | `Post-Lab.md` |
 
 All notebooks run in **Google Colab**, so you only need a web browser. There's nothing to install locally. Modules are open-source, self-contained, and designed to be adapted for your own courses.
@@ -59,7 +59,7 @@ All notebooks run in **Google Colab**, so you only need a web browser. There's n
 | M8 | QML in Maintenance Recommendation | [`M8-Maintenance-Action-Recommendation/`](M8-Maintenance-Action-Recommendation/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1uTHp9blNBqldvZNXcff2q1rti8m4OJkn?usp=sharing) |
 | M9 | Road Maintenance Prediction (runs on real IBM quantum hardware) | [`M9-Road-Maintenance-Action-Recommendation/`](M9-Road-Maintenance-Action-Recommendation/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1NWJpxYsbKGfar8REnlxzPclIKkiwQbmY?usp=sharing) |
 
-> Module content and numbering are subject to change. The [website](https://SITE-LINK-PLACEHOLDER) always has the current list.
+> Module content and numbering are subject to change. The [website](https://sites.google.com/view/qml4se) always has the current list.
 
 ---
 
@@ -80,23 +80,40 @@ All notebooks run in **Google Colab**, so you only need a web browser. There's n
 │   │   ├── Helloworld-example.md
 │   │   └── Outputs.md
 │   ├── IBM-Quantum-Setup.md
-│   └── Post-Lab.md
+│   ├── Post-Lab.md
+│   ├── Code/
+│   │   └── M0_HelloWorldExample.ipynb
+│   └── Dataset/                 # Empty: M0 uses no dataset
 ├── M1-Quantum-Support-Vector-Machine/
 │   ├── M1-Quantum-Support-Vector-Machine.md
 │   ├── Pre-Lab.md
 │   ├── Lab.md
-│   └── Post-Lab.md
+│   ├── Post-Lab.md
+│   ├── Code/                    # The lab notebook
+│   │   └── M1_Quantum_Support_Vector_Machine.ipynb
+│   └── Dataset/
+│       └── Dataset-Download.md  # Google Drive link for the data files
 ├── M2-Quantum-Neural-Networks/
 │   ├── M2-Quantum-Neural-Networks.md
 │   ├── Pre-Lab.md
 │   ├── Lab/
 │   │   ├── Lab.md
 │   │   └── Graphs.md
-│   └── Post-Lab.md
+│   ├── Post-Lab.md
+│   ├── Code/
+│   │   └── M2_Quantum_Neural_Networks.ipynb
+│   └── Dataset/
+│       └── Dataset-Download.md
 ├── ...                          # M3–M8 follow the same pattern
 └── M9-Road-Maintenance-Action-Recommendation/
     ├── M9-Road-Maintenance-Action-Recommendation.md
-    └── Pre-Lab.md
+    ├── Pre-Lab.md
+    ├── Lab.md
+    ├── Post-Lab.md
+    ├── Code/
+    │   └── M9_Road_Maintenance_Action_Recommendation.ipynb
+    └── Dataset/
+        └── Dataset-Download.md
 ```
 
 ---
@@ -106,7 +123,8 @@ All notebooks run in **Google Colab**, so you only need a web browser. There's n
 1. Pick a module from the table above (new to QML? start with **M0**).
 2. Read the module's `Pre-Lab.md`.
 3. Click **Open in Colab** to launch the notebook in your browser, then run the cells top to bottom.
-   - Some notebooks load datasets from Google Drive. Update the file path in the notebook if prompted.
+   - Notebooks that use a dataset load it from Google Drive in their **Data Loading** section. Download the data files from the link in the module's `Dataset/Dataset-Download.md` (or the Lab page) and upload them to `MyDrive/Colab Notebooks/`, or change the path (`CSV_PATH`) in that cell to where you put them.
+   - To run a notebook from this repository instead, open it from the module's `Code/` folder (in Colab: **File → Open notebook → GitHub**).
    - Modules that run on real quantum hardware need a free [IBM Quantum](https://quantum.cloud.ibm.com/) account. Store your API key and instance CRN in Colab Secrets (key icon in the left sidebar), not in the notebook itself.
 4. Finish with the module's `Post-Lab.md`.
 
