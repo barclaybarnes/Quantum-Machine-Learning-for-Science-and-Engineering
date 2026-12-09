@@ -32,7 +32,7 @@
 
 ![For Creditcard Dataset](../../images/img086.png)
 
-[**Ransomware Dataset**](https://drive.google.com/file/d/1GYOlPbrjmvzgtXvcrHCkAgErVk8USMPw/view?usp=drive_link)
+[**Ransomware Dataset**](https://drive.google.com/drive/folders/1SevSUP8v7aw42joXj2h_WdYORZaMAb_n?usp=drive_link)
 
 ---
 *Source: <https://sites.google.com/view/qml4se/m3-qml-vs-cml/lab/qml-vs-cml>*

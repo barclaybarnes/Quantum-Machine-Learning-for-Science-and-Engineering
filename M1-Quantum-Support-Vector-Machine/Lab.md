@@ -84,7 +84,7 @@ Installing Required libraries
 
 **Link for the code:** [*Code Link*](https://colab.research.google.com/drive/1hqQOa3hHhzB9S2HjceaJStvQqWWv_sxY?usp=sharing)*(Time took to run the code: 2 hrs)*
 
-**Link for Dataset:** [*Dataset Link*](https://drive.google.com/file/d/1XPQDOJw0W555DBqJFscJt1vPip63Vt2T/view?usp=drive_link)
+**Link for Dataset:** [*Dataset Link*](https://drive.google.com/drive/folders/10BGIbzDLP7Vv4Z4I27ErO3zWRBscjUys?usp=drive_link)
 
 ---
 *Source: <https://sites.google.com/view/qml4se/m1-quantum-support-vector-machine/lab>*

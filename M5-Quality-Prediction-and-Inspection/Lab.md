@@ -106,9 +106,7 @@
 
 *Code Link:* [*Code*](https://colab.research.google.com/drive/1hhoZJOGTVJ01mNwKP3lnFKRLv88Dai5M?usp=sharing)*(Time took to run the code: 2 hrs)*
 
-*Dataset Link:* [*Dataset*](https://drive.google.com/drive/folders/1xVOXfCb79Mjxx-8LPKFHZOK4hwTPnAGO?usp=drive_link)
-
-*Downloaded Dataset Link:* [*Dataset*](https://drive.google.com/file/d/1ssjVeOcr45zTJPu2EjxXEnAhozPyhNaZ/view?usp=drive_link)
+*Dataset Link:* [*Dataset*](https://drive.google.com/drive/folders/1IANoB43sXuaGK5-ytGkNS9-3qQyWoSFT?usp=drive_link)
 
 ---
 *Source: <https://sites.google.com/view/qml4se/m5-quality-prediction-and-inspection/lab>*

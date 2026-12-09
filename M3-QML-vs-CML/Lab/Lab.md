@@ -66,7 +66,7 @@
 
 ![Accuracies (for the creditcard dataset)](../../images/img082.png)
 
-**Link for the code:** [**Code Link**](https://colab.research.google.com/drive/1uchnPpV-2pKPSx2_VEq5Tp8NmhM4qmLl?usp=sharing)**(Time took to run the code: 35-45 min) Link for Dataset:** [**Dataset Link**](https://drive.google.com/file/d/1z5hQ0GUK7i3djXFKqq_c-3-o9Pwtd4n1/view?usp=drive_link)
+**Link for the code:** [**Code Link**](https://colab.research.google.com/drive/1uchnPpV-2pKPSx2_VEq5Tp8NmhM4qmLl?usp=sharing)**(Time took to run the code: 35-45 min) Link for Dataset:** [**Dataset Link**](https://drive.google.com/drive/folders/1SevSUP8v7aw42joXj2h_WdYORZaMAb_n?usp=drive_link)
 
 [**QML vs CML**](QML-VS-CML.md)
 

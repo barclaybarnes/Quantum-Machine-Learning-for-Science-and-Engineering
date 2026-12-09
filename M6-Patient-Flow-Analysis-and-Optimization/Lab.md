@@ -90,9 +90,7 @@ The cost function graph shows a decreasing trend with fluctuations, indicating s
 
 *Code Link:* [*Code*](https://colab.research.google.com/drive/1tzq2uUSsHXpcHX_rmOxLsMZjgcT0jTPK?usp=sharing)*(Time took to run the code: 45 - 50 mins)*
 
-*Downloaded Dataset Link:* [*Dataset*](https://drive.google.com/file/d/1If8gTpW73Rbc67iT3tgi5WByKi6brNVz/view?usp=drive_link)
-
-*Dataset Link:* [*Dataset*](https://drive.google.com/drive/folders/1O24AWzcu6PZpKqQ3w36DGaidWbPx4jnS?usp=drive_link)
+*Dataset Link:* [*Dataset*](https://drive.google.com/drive/folders/1gV684pHlNJ57z5c3hTznf-briM5n3tlz?usp=drive_link)
 
 ---
 *Source: <https://sites.google.com/view/qml4se/m6-patient-flow-analysis-and-optimization/lab>*

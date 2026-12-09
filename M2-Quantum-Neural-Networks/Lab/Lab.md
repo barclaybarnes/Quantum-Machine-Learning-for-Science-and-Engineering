@@ -122,7 +122,7 @@
 
 **Link for the graph:** [*Graph*](Graphs.md)
 
-**Link for Dataset:** [*Dataset Link*](https://drive.google.com/file/d/1I-rLbaZXo8RJAs9l8ubIbnKMTErN3XdE/view?usp=drive_link)
+**Link for Dataset:** [*Dataset Link*](https://drive.google.com/drive/folders/130vC0Du3sTsCIvaliM1dnXHNwUzz5JKc?usp=drive_link)
 
 ---
 *Source: <https://sites.google.com/view/qml4se/m2-quantum-neural-networks/lab>*
