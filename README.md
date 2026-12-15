@@ -6,7 +6,7 @@
   </a>
 </p>
 
-> **📍 Start here: [QML4S&E Website](https://sites.google.com/view/qml4se)**
+> **  Start here: [QML4S&E Website](https://sites.google.com/view/qml4se)**
 > The website is the main home of the learning modules. This repository mirrors the module materials (pre-lab, notebook, post-lab) for version control and open-source access.
 
 ---
