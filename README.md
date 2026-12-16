@@ -48,16 +48,21 @@ All notebooks run in **Google Colab**, so you only need a web browser. There's n
 
 | # | Module | Folder | Open in Colab |
 |---|---|---|---|
-| M0 | Overview, Hello World Example, and IBM Quantum Account Setup | [`M0-Getting-Started-Overview-and-Hello-World-Example/`](M0-Getting-Started-Overview-and-Hello-World-Example/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1GyTlLHFJUMAdk7EbB73PjsVf5OD9HMg9?usp=sharing) |
-| M1 | Quantum Support Vector Machine | [`M1-Quantum-Support-Vector-Machine/`](M1-Quantum-Support-Vector-Machine/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1hqQOa3hHhzB9S2HjceaJStvQqWWv_sxY?usp=sharing) |
-| M2 | Quantum Neural Networks | [`M2-Quantum-Neural-Networks/`](M2-Quantum-Neural-Networks/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1TjqNgD7Pe4w_yBMNoP-hyaCG8kaJL2dy?usp=sharing) |
-| M3 | Quantum vs. Classical Machine Learning | [`M3-QML-vs-CML/`](M3-QML-vs-CML/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1uchnPpV-2pKPSx2_VEq5Tp8NmhM4qmLl?usp=sharing) |
-| M4 | QML in Predicting Product Backorder | [`M4-Predicting-Product-Back-order/`](M4-Predicting-Product-Back-order/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1KeSAomK1jjZVjHZtEQUepk5vT0P6YXNZ?usp=sharing) |
-| M5 | QML in Quality Prediction and Inspection | [`M5-Quality-Prediction-and-Inspection/`](M5-Quality-Prediction-and-Inspection/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1hhoZJOGTVJ01mNwKP3lnFKRLv88Dai5M?usp=sharing) |
-| M6 | QML in Patient Flow Analysis | [`M6-Patient-Flow-Analysis-and-Optimization/`](M6-Patient-Flow-Analysis-and-Optimization/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1tzq2uUSsHXpcHX_rmOxLsMZjgcT0jTPK?usp=sharing) |
-| M7 | QML in Energy Consumption Estimation | [`M7-Energy-Consumption-Estimation/`](M7-Energy-Consumption-Estimation/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1EpDehPLtW3mtWB6_pLo-3wZ_kLAu6zF_?usp=sharing) |
-| M8 | QML in Maintenance Recommendation | [`M8-Maintenance-Action-Recommendation/`](M8-Maintenance-Action-Recommendation/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1uTHp9blNBqldvZNXcff2q1rti8m4OJkn?usp=sharing) |
-| M9 | Road Maintenance Prediction (runs on real IBM quantum hardware) | [`M9-Road-Maintenance-Action-Recommendation/`](M9-Road-Maintenance-Action-Recommendation/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1NWJpxYsbKGfar8REnlxzPclIKkiwQbmY?usp=sharing) |
+| M0 | Overview, Hello World Example, and IBM Quantum Account Setup | [`M00-Getting-Started-Overview-and-Hello-World-Example/`](M00-Getting-Started-Overview-and-Hello-World-Example/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1GyTlLHFJUMAdk7EbB73PjsVf5OD9HMg9?usp=sharing) |
+| M1 | Quantum Support Vector Machine | [`M01-Quantum-Support-Vector-Machine/`](M01-Quantum-Support-Vector-Machine/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1hqQOa3hHhzB9S2HjceaJStvQqWWv_sxY?usp=sharing) |
+| M2 | Quantum Neural Networks | [`M02-Quantum-Neural-Networks/`](M02-Quantum-Neural-Networks/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1TjqNgD7Pe4w_yBMNoP-hyaCG8kaJL2dy?usp=sharing) |
+| M3 | Quantum vs. Classical Machine Learning | [`M03-QML-vs-CML/`](M03-QML-vs-CML/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1uchnPpV-2pKPSx2_VEq5Tp8NmhM4qmLl?usp=sharing) |
+| M4 | QML in Predicting Product Backorder | [`M04-Predicting-Product-Back-order/`](M04-Predicting-Product-Back-order/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1KeSAomK1jjZVjHZtEQUepk5vT0P6YXNZ?usp=sharing) |
+| M5 | QML in Quality Prediction and Inspection | [`M05-Quality-Prediction-and-Inspection/`](M05-Quality-Prediction-and-Inspection/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1hhoZJOGTVJ01mNwKP3lnFKRLv88Dai5M?usp=sharing) |
+| M6 | QML in Patient Flow Analysis | [`M06-Patient-Flow-Analysis-and-Optimization/`](M06-Patient-Flow-Analysis-and-Optimization/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1tzq2uUSsHXpcHX_rmOxLsMZjgcT0jTPK?usp=sharing) |
+| M7 | QML in Energy Consumption Estimation | [`M07-Energy-Consumption-Estimation/`](M07-Energy-Consumption-Estimation/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1EpDehPLtW3mtWB6_pLo-3wZ_kLAu6zF_?usp=sharing) |
+| M8 | QML in Maintenance Recommendation | [`M08-Maintenance-Action-Recommendation/`](M08-Maintenance-Action-Recommendation/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1uTHp9blNBqldvZNXcff2q1rti8m4OJkn?usp=sharing) |
+| M9 | Road Maintenance Prediction (runs on real IBM quantum hardware) | [`M09-Road-Maintenance-Action-Recommendation/`](M09-Road-Maintenance-Action-Recommendation/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1NWJpxYsbKGfar8REnlxzPclIKkiwQbmY?usp=sharing) |
+| M10 | QML in Structural Health Monitoring | [`M10-QML-in-Structural-Health-Monitoring/`](M10-QML-in-Structural-Health-Monitoring/) | _Coming soon_ |
+| M11 | QML in Traffic Flow Prediction (TFP) | [`M11-QML-in-Traffic-Flow-Prediction-(TFP)/`](M11-QML-in-Traffic-Flow-Prediction-%28TFP%29/) | _Coming soon_ |
+| M12 | QML in Construction Site Safety and Risk Prediction | [`M12-QML-in-Construction-Site-Safety-and-Risk-Prediction/`](M12-QML-in-Construction-Site-Safety-and-Risk-Prediction/) | _Coming soon_ |
+| M13 | QML in Flood and Drought Forecasts | [`M13-QML-in-Flood-and-Drought-Forecasts/`](M13-QML-in-Flood-and-Drought-Forecasts/) | _Coming soon_ |
+| M14 | QML in Air Quality and Pollution Modeling | [`M14-QML-in-Air-Quality-and-Pollution-Modeling/`](M14-QML-in-Air-Quality-and-Pollution-Modeling/) | _Coming soon_ |
 
 > Module content and numbering are subject to change. The [website](https://sites.google.com/view/qml4se) always has the current list.
 
@@ -69,7 +74,7 @@ All notebooks run in **Google Colab**, so you only need a web browser. There's n
 .
 ├── README.md
 ├── images/                      # Figures used by the module pages
-├── M0-Getting-Started-Overview-and-Hello-World-Example/
+├── M00-Getting-Started-Overview-and-Hello-World-Example/
 │   ├── M0-Getting-Started-Overview-and-Hello-World-Example.md
 │   ├── Overview/
 │   │   ├── Overview.md
@@ -84,7 +89,7 @@ All notebooks run in **Google Colab**, so you only need a web browser. There's n
 │   ├── Code/
 │   │   └── M0_HelloWorldExample.ipynb
 │   └── Dataset/                 # Empty: M0 uses no dataset
-├── M1-Quantum-Support-Vector-Machine/
+├── M01-Quantum-Support-Vector-Machine/
 │   ├── M1-Quantum-Support-Vector-Machine.md
 │   ├── Pre-Lab.md
 │   ├── Lab.md
@@ -93,7 +98,7 @@ All notebooks run in **Google Colab**, so you only need a web browser. There's n
 │   │   └── M1_Quantum_Support_Vector_Machine.ipynb
 │   └── Dataset/
 │       └── Dataset-Download.md  # Google Drive link for the data files
-├── M2-Quantum-Neural-Networks/
+├── M02-Quantum-Neural-Networks/
 │   ├── M2-Quantum-Neural-Networks.md
 │   ├── Pre-Lab.md
 │   ├── Lab/
@@ -104,16 +109,21 @@ All notebooks run in **Google Colab**, so you only need a web browser. There's n
 │   │   └── M2_Quantum_Neural_Networks.ipynb
 │   └── Dataset/
 │       └── Dataset-Download.md
-├── ...                          # M3–M8 follow the same pattern
-└── M9-Road-Maintenance-Action-Recommendation/
-    ├── M9-Road-Maintenance-Action-Recommendation.md
-    ├── Pre-Lab.md
-    ├── Lab.md
-    ├── Post-Lab.md
-    ├── Code/
-    │   └── M9_Road_Maintenance_Action_Recommendation.ipynb
-    └── Dataset/
-        └── Dataset-Download.md
+├── ...                          # M03–M08 follow the same pattern
+├── M09-Road-Maintenance-Action-Recommendation/
+│   ├── M9-Road-Maintenance-Action-Recommendation.md
+│   ├── Pre-Lab.md
+│   ├── Lab.md
+│   ├── Post-Lab.md
+│   ├── Code/
+│   │   └── M9_Road_Maintenance_Action_Recommendation.ipynb
+│   └── Dataset/
+│       └── Dataset-Download.md
+├── M10-QML-in-Structural-Health-Monitoring/  # M10–M14: materials coming soon
+├── M11-QML-in-Traffic-Flow-Prediction-(TFP)/
+├── M12-QML-in-Construction-Site-Safety-and-Risk-Prediction/
+├── M13-QML-in-Flood-and-Drought-Forecasts/
+└── M14-QML-in-Air-Quality-and-Pollution-Modeling/
 ```
 
 ---
@@ -141,7 +151,3 @@ This repository is part of the QML4S&E community effort to promote long-term QML
 The work is partially supported by the U.S. National Science Foundation under award \#2413540. Any opinions, findings, and conclusions or recommendations expressed in this material are those of the authors and do not necessarily reflect the views of the National Science Foundation.
 
 Developed at Kennesaw State University, College of Computing and Software Engineering.
-
-## License
-
-<!-- TODO: choose a license (e.g., MIT for code, CC BY 4.0 for lab text) and add a LICENSE file -->
